@@ -1,6 +1,6 @@
 # Cat Grass with Purr
 
-![Cat Grass screenshot](IMAGE-LINK)
+![Cat Grass screenshot](https://github.com/user-attachments/assets/8e74494d-c97b-463f-9ee1-864f7c6203a9)
 
 **A German language model and an image model that run entirely in TurboWarp.**
 
